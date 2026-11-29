@@ -1,7 +1,7 @@
 # bacchin.app: come si aggiorna il sito
 
 Guida per le sessioni che lavorano sul sito, in particolare quando si aggiornano
-le pagine di **assistenza** e di **privacy** delle app.
+le pagine di **supporto** e di **privacy** delle app.
 
 Stato verificato il 26 novembre 2026.
 
@@ -11,7 +11,7 @@ Le pagine si modificano **solo** nel repo `fbacchin/fbacchin.github.io`.
 Il repo `fbacchin/app` **non serve più**: GitHub lo ha bloccato il 25 novembre
 2026. Da allora `https://fbacchin.github.io/app/...` è servito dalla cartella
 `app/` di questo stesso repo, quindi risponde solo per i file che ci sono (le
-pagine di assistenza e privacy, il manifest dei codici di gara) e dà 404 per
+pagine di supporto e privacy, il manifest dei codici di gara) e dà 404 per
 tutto il resto. I dati che le app scaricano escono da `bacchin.app` (vedi «Da
 dove arrivano i dati»).
 
@@ -19,7 +19,7 @@ dove arrivano i dati»).
 
 | Cosa | Repository | Si vede su | Si modifica? |
 |---|---|---|---|
-| Il sito: home, pagine delle app, assistenza, privacy | `fbacchin/fbacchin.github.io` | `https://bacchin.app` | **Sì, qui** |
+| Il sito: home, pagine delle app, supporto, privacy | `fbacchin/fbacchin.github.io` | `https://bacchin.app` | **Sì, qui** |
 | I dati letti dalle app (tassi, Gottardo) | Worker di Cloudflare, fuori dai repo | `https://bacchin.app/tassi/` e `https://widget.bacchin.app/` | No: non sono file del sito |
 | Il vecchio repo dei dati (bloccato da GitHub dal 25 novembre 2026) | `fbacchin/app` | niente: `fbacchin.github.io/app/` ora mostra la cartella `app/` di questo repo | No: non si usa più |
 | I giochi | `fbacchin/Giochi` | `https://giochi.bacchin.app` | Sì, nel loro repo |
@@ -41,7 +41,7 @@ Cloudflare toglie `.html` dagli indirizzi con un reindirizzamento:
 index.html              home
 stile.css               foglio di stile comune (richiamato come stile.css?v=...)
 fonts/                  caratteri ospitati sul sito (niente Google Fonts)
-privacy.html            privacy del sito + indice di assistenza e privacy delle app
+privacy.html            privacy del sito + indice di supporto e privacy delle app
 EuriborX.html           pagine di presentazione, una per app
 LiborX.html
 Mortgage.html
@@ -64,7 +64,7 @@ _redirects              rimandi di Cloudflare (per esempio /euribor-oggi -> /fin
 stampa/                 materiali stampa di Gottardo Live
 sitemap.xml  robots.txt  404.html  og.png
 app-ads.txt             serve a Google AdMob: NON cancellare
-app/                    assistenza e privacy di ogni app  <-- il lavoro si fa qui
+app/                    supporto e privacy di ogni app  <-- il lavoro si fa qui
 en/ fr/ de/ es/         il sito tradotto (vedi «Il sito in 5 lingue»)
 app-store-badge-*.svg   badge ufficiali Apple, uno per lingua (it, en, fr, de, es)
 ```
@@ -97,11 +97,11 @@ browser).
 - Tedesco con la grafia svizzera (`ss`, mai `ß`), «du»; francese con «vous»;
   spagnolo con «tú». I nomi delle app non si traducono.
 
-### La cartella `app/`: assistenza e privacy
+### La cartella `app/`: supporto e privacy
 
 Una cartella per app. Attenzione: i nomi dei file non sono uniformi.
 
-| App | Cartella | Assistenza | Privacy |
+| App | Cartella | Supporto | Privacy |
 |---|---|---|---|
 | Euribor X | `app/EuriborX/` | `support.html` | `privacy.html` |
 | Libor X | `app/LiborX/` | `support.html` | `privacy.html` |
@@ -181,7 +181,7 @@ lingue le genera `strumenti/euribor_oggi.py` dai CSV di `bacchin.app/tassi/`. Il
 workflow `.github/workflows/euribor-oggi.yml` lo lancia alle 6:30, 10:30, 14:30 e
 18:30 UTC.
 
-## Procedura: aggiornare assistenza o privacy di un'app
+## Procedura: aggiornare supporto o privacy di un'app
 
 1. **Parti dall'ultima versione.** Clona di nuovo
    `fbacchin/fbacchin.github.io`, oppure fai `git pull`. Più sessioni lavorano
@@ -214,7 +214,7 @@ workflow `.github/workflows/euribor-oggi.yml` lo lancia alle 6:30, 10:30, 14:30 
 
 ## Aggiungere un'app nuova
 
-1. Crea `app/<Cartella>/` con assistenza, privacy e icona.
+1. Crea `app/<Cartella>/` con supporto, privacy e icona.
 2. Crea la pagina di presentazione nella radice, copiando la struttura di una
    esistente (per esempio `Leasing.html`).
 3. Aggiungi la riga in `index.html`.
@@ -230,7 +230,7 @@ workflow `.github/workflows/euribor-oggi.yml` lo lancia alle 6:30, 10:30, 14:30 
 
 Togli la riga da `index.html`, da `privacy.html` e da `sitemap.xml`, poi sistema
 i link delle app vicine. La pagina di presentazione diventa un rimando (come
-`EuriborMac.html`). Assistenza e privacy in `app/<Cartella>/` **restano**:
+`EuriborMac.html`). Supporto e privacy in `app/<Cartella>/` **restano**:
 servono a chi ha ancora l'app installata.
 
 ## Convenzioni da rispettare
@@ -239,11 +239,11 @@ servono a chi ha ancora l'app installata.
 - **Lingue:** ogni pagina del sito esiste in 5 lingue (vedi «Il sito in 5
   lingue»): una modifica fatta solo in italiano lascia le traduzioni indietro.
 - **Piede delle pagine del sito:** indirizzo email e link «Privacy e
-  assistenza» verso `/privacy`.
+  supporto» verso `/privacy`.
 - **Email:** le pagine del sito usano `info@bacchin.app`. Le pagine di
-  assistenza e privacy delle app usano `bacchin@tiscali.it`: è voluto, non
+  supporto e privacy delle app usano `bacchin@tiscali.it`: è voluto, non
   uniformare.
-- **Link ad assistenza e privacy** dalle pagine del sito: forma breve, per
+- **Link a supporto e privacy** dalle pagine del sito: forma breve, per
   esempio `/app/Leasing/support`.
 - **Link all'App Store:** ogni pagina di presentazione ha sotto il titolo il
   badge ufficiale Apple (`app-store-badge-it.svg`, scaricato da Apple: non va
@@ -260,7 +260,7 @@ servono a chi ha ancora l'app installata.
   o acquisto una tantum. La vecchia versione a pagamento si chiama «Legacy» e
   non riceve aggiornamenti. Non esistono più versioni «Light» di queste app.
 - **Euribor per Mac** è dismessa e tolta dall'App Store: le sue pagine di
-  assistenza e privacy sono state cancellate. Resta solo `EuriborMac.html`, che
+  supporto e privacy sono state cancellate. Resta solo `EuriborMac.html`, che
   rimanda a /EuriborX.
 - **Guess the China Province** è stata ritirata dalla vendita (ottobre 2026):
   era l'ultima app che usava `Help.html` e il repo `privacy-and-support`,

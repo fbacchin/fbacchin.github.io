@@ -98,7 +98,7 @@ L = {
   rata_uguale=", praticamente come un anno fa.",
   titolo=lambda b, v3, v12: f"Euribor oggi, {b}: 3 mesi {v3}, 12 mesi {v12}",
   descr=lambda D, v1, v3, v6, v12: f"Euribor di {D}: 1 mese {v1}, 3 mesi {v3}, 6 mesi {v6}, 12 mesi {v12}. Variazioni, grafico di un anno e cosa significa per la rata del mutuo.",
-  h1="Euribor oggi", tutte_app="Tutte le app", privacy="Privacy e assistenza", lingua="Lingua",
+  h1="Euribor oggi", tutte_app="Tutte le app", privacy="Privacy e supporto", lingua="Lingua",
   tesi=lambda D: f"I tassi Euribor del <strong>fixing di {D}</strong>, con la variazione rispetto al giorno prima, il grafico dell'ultimo anno e <strong>cosa significa per la rata di un mutuo variabile</strong>. La pagina si aggiorna da sola ogni giorno lavorativo.",
   quando=lambda d, de, u: f"Euribor: fixing del {d} · €STR: {de} · variazioni in punti base ({u}) rispetto al fixing precedente",
   h2_lettura="La lettura di oggi", h2_var="Le variazioni", h2_grafico="Gli ultimi dodici mesi", h2_faq="Domande frequenti",
