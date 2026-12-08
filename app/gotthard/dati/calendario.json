@@ -1,5 +1,5 @@
 {
- "pubblicato": "2026-11-26T12:58:54Z",
+ "pubblicato": "2026-12-08T12:46:59Z",
  "giorni": [
   {
    "data": "2026-11-01",
@@ -23,6 +23,16 @@
      "festa": "ognissanti"
     }
    ]
+  },
+  {
+   "data": "2026-12-08",
+   "direzione": "south",
+   "motivi": [
+    {
+     "tipo": "manuale"
+    }
+   ],
+   "livello": "molto critico"
   },
   {
    "data": "2026-12-18",
