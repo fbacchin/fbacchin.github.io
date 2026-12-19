@@ -1,5 +1,5 @@
 {
- "pubblicato": "2026-12-08T12:47:13Z",
+ "pubblicato": "2026-12-19T10:56:47Z",
  "giorni": [
   {
    "data": "2026-11-01",
@@ -47,7 +47,7 @@
   {
    "data": "2026-12-18",
    "direzione": "south",
-   "livello": "molto critico",
+   "livello": "critico",
    "motivi": [
     {
      "tipo": "inizio_ferie",
@@ -102,7 +102,7 @@
   {
    "data": "2026-12-19",
    "direzione": "south",
-   "livello": "molto critico",
+   "livello": "critico",
    "motivi": [
     {
      "tipo": "inizio_ferie",
