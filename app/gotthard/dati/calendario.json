@@ -1,5 +1,5 @@
 {
- "pubblicato": "2026-12-19T10:56:47Z",
+ "pubblicato": "2026-12-22T18:53:17Z",
  "giorni": [
   {
    "data": "2026-11-01",
@@ -151,37 +151,6 @@
      "nome": "Weihnachtsferien 2026/27",
      "regione": "CH-BS",
      "fonte": "https://data-bs.ch/stata/ed/schulferien/SchulferienBS.ics"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-22",
-   "direzione": "south",
-   "livello": "molto critico",
-   "motivi": [
-    {
-     "tipo": "inizio_ferie",
-     "nome": "Weihnachtsferien 2026/27",
-     "regione": "DE-BW",
-     "fonte": "https://km.baden-wuerttemberg.de/de/service/ferien"
-    },
-    {
-     "tipo": "inizio_ferie",
-     "nome": "Weihnachtsferien 2026/27",
-     "regione": "DE-NW",
-     "fonte": "https://www.schulministerium.nrw/service/ferienordnung-fuer-nordrhein-westfalen-fuer-die-schuljahre-bis-202930"
-    },
-    {
-     "tipo": "inizio_ferie",
-     "nome": "Weihnachtsferien 2026/27",
-     "regione": "DE-HE",
-     "fonte": "https://kultus.hessen.de/schulsystem/ferien/ferientermine"
-    },
-    {
-     "tipo": "inizio_ferie",
-     "nome": "Weihnachtsferien 2026/27",
-     "regione": "DE-RP",
-     "fonte": "https://bm.rlp.de/service/ferientermine"
     }
    ]
   },
