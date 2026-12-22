@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Quanto vale la mia azienda? Calcolo guidato | fAIrvalue</title>
+<meta name="description" content="Tre domande per un primo intervallo di valore della tua PMI, poi passi facoltativi per renderlo più solido. Per aziende italiane e svizzere. I dati restano nel tuo browser.">
+<meta property="og:title" content="Quanto vale la mia azienda? Calcolo guidato | fAIrvalue">
+<meta property="og:description" content="Tre domande per un primo intervallo di valore della tua PMI, poi passi facoltativi per renderlo più solido. Per aziende italiane e svizzere. I dati restano nel tuo browser.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bacchin.app/og.png">
+<meta property="og:locale" content="it_IT">
+<meta name="theme-color" content="#F7F4EE">
+<link rel="icon" type="image/png" href="/app/FairValue/favicon.png">
+<link rel="apple-touch-icon" href="/app/FairValue/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/app/FairValue/fairvalue.css?v=2026-11-27k">
+<link rel="stylesheet" href="/finanza/fairvalue.css?v=2026-12-22">
+<link rel="canonical" href="https://bacchin.app/finanza/fairvalue">
+<link rel="alternate" hreflang="it" href="https://bacchin.app/finanza/fairvalue">
+<link rel="alternate" hreflang="en" href="https://bacchin.app/en/finanza/fairvalue">
+<link rel="alternate" hreflang="x-default" href="https://bacchin.app/finanza/fairvalue">
+</head>
+<body class="fv fv-tool" data-schermo="inizio">
+<div class="fv-foglio">
+
+  <header class="fv-testata">
+    <a class="fv-marchio" href="/FairValue"><img src="/app/FairValue/logo.png" width="187" height="36" alt="fAIrvalue"></a>
+    <label class="fv-lingua"><select aria-label="Lingua" onchange="try{localStorage.setItem('bacchin-lang',this.value)}catch(e){}location.href=(this.value=='it'?'/finanza/fairvalue':'/en/finanza/fairvalue')+location.hash"><option value="it" selected>🇮🇹 Italiano</option><option value="en">🇬🇧 English</option></select></label>
+  </header>
+
+  <div class="ft-corpo">
+    <main id="app">
+      <h1>Quanto vale la mia azienda?</h1>
+      <p class="ft-sotto">Rispondi a tre domande: hai subito un primo intervallo. Poi lo rendi più solido, un pezzo alla volta.</p>
+      <noscript><p>Questo strumento fa i conti nel tuo browser, quindi ha bisogno di JavaScript. Attivalo, poi ricarica la pagina.</p></noscript>
+    </main>
+    <aside id="lato" aria-label="Risultato e conti" hidden></aside>
+  </div>
+
+  <div id="dati" hidden><span id="dati-testo"></span><button type="button" class="ft-link" data-az="cancella">Cancella i miei dati</button></div>
+  <footer class="fv-piede"><a href="/FairValue">L'app fAIrvalue per iPhone, iPad e Mac</a><br><a href="mailto:info@bacchin.app">info@bacchin.app</a>, <a href="/privacy">Privacy e supporto</a><br>© 2026 Fabrizio Bacchin</footer>
+  <div id="barra" hidden></div>
+</div>
+<div id="foglio" aria-hidden="true"></div>
+<script src="/finanza/fairvalue-calcoli.js?v=2026-12-22"></script>
+<script src="/finanza/fairvalue.js?v=2026-12-22"></script>
+</body>
+</html>
