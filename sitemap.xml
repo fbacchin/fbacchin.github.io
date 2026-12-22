@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bacchin.app/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/en/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/fr/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/de/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/es/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/EuriborX</loc>
@@ -242,23 +242,23 @@
   </url>
   <url>
     <loc>https://bacchin.app/privacy</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/en/privacy</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/fr/privacy</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/de/privacy</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/es/privacy</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url><loc>https://bacchin.app/stampa/gottardo</loc></url>
   <url><loc>https://bacchin.app/stampa/gotthard</loc></url>
@@ -304,6 +304,26 @@
   <url>
     <loc>https://bacchin.app/es/finanza/dashboard-bce</loc>
     <lastmod>2026-10-09</lastmod>
+  </url>
+  <url>
+    <loc>https://bacchin.app/finanza/fairvalue</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://bacchin.app/en/finanza/fairvalue</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://bacchin.app/fr/finanza/fairvalue</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://bacchin.app/de/finanza/fairvalue</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://bacchin.app/es/finanza/fairvalue</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://bacchin.app/finanza/euribor-oggi</loc>

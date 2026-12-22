@@ -25,12 +25,13 @@
     s = s.toLowerCase().replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/[\u2212\u2013\u2014]/g, '-').replace(/[\u2018\u2019\u00b4`]/g, "'");
     var neg = false;
     if (/^\(.*\)$/.test(s)) { neg = true; s = s.slice(1, -1); }
-    s = s.replace(/€|\beuro?\b|\bchf\b|\bfranchi\b|\bfrancs?\b|\bsfr\b\.?|\bfr\.?(?=\s|\d|$)/g, ' ');
-    if (tipo === 'decimale') s = s.replace(/%|×|\bvolte\b|\btimes\b|x\s*$/g, ' ');
+    s = s.replace(/^([tkm])\s?(?:chf|eur|€)\s*(.*)$/, '$2 $1').replace(/([\d\s][tkm])(?:chf|eur)\.?$/, '$1');   // TCHF 850, 850 kCHF
+    s = s.replace(/€|\beuro?s?\b|\bchf\b|\bfranchi\b|\bfrancs?\b|\bfranken\b|\bfrancos?\b|\bsfr\b\.?|\bfr\.?(?=\s|\d|$)/g, ' ');
+    if (tipo === 'decimale') s = s.replace(/%|×|\bvolte\b|\btimes\b|\bfois\b|\bmal\b|\bveces\b|x\s*$/g, ' ');
     s = s.trim().replace(/[.,]\s*-+$/, '');           // 1'200.-
     var mol = 1;
-    var u = s.match(/^(.*?[\d.,'])\s*(milion[ei]|millions?|mln|mio|m|migliaia|mila|thousand|k)\.?$/);
-    if (u) { mol = /^(milion|million|mln|mio|m$)/.test(u[2]) ? 1e6 : 1e3; s = u[1]; }
+    var u = s.match(/^(.*?[\d.,'])\s*(milion[ei]|millions?|million(?:en)?|mill[oó]n|millones|mln|mio|m|migliaia|mila|mille|thousand|tausend|tsd|tds|miles|mil|k|t)\.?$/);
+    if (u) { mol = /^(milion|mill?[ió]o?n|millones|mln|mio|m$)/.test(u[2]) ? 1e6 : 1e3; s = u[1]; }
     s = s.replace(/\s+/g, '');
     if (/^-/.test(s)) { neg = !neg; s = s.slice(1); } else if (/^\+/.test(s)) s = s.slice(1);
     else if (/\d-$/.test(s)) { neg = !neg; s = s.slice(0, -1); }
@@ -205,8 +206,9 @@
   /* ---------- Scrittura dei numeri ---------- */
 
   function separatori(lingua, valuta) {
-    if (valuta === 'CHF') return { m: '\u2019', d: lingua === 'it' ? ',' : '.' };
-    return lingua === 'it' ? { m: '.', d: ',' } : { m: ',', d: '.' };
+    var d = lingua === 'en' ? '.' : ',';
+    if (valuta === 'CHF') return { m: '\u2019', d: d };
+    return { m: lingua === 'en' ? ',' : lingua === 'fr' ? '\u202f' : '.', d: d };
   }
   function numero(v, dec, lingua, valuta) {
     var s = separatori(lingua, valuta), x = Math.abs(v).toFixed(dec).split('.');
@@ -217,12 +219,12 @@
     var dec = Math.abs(v) < 1000 && Math.abs(v * 100 % 100) > 0.5 ? 2 : 0;
     var n = numero(v, dec, lingua, valuta);
     if (valuta === 'CHF') return 'CHF\u00a0' + n;
-    return lingua === 'it' ? n + '\u00a0€' : n.replace(/^(\u2212?)/, '$1€');
+    return lingua === 'en' ? n.replace(/^(\u2212?)/, '$1€') : n + '\u00a0€';
   }
   // 5 -> "5", 5.5 -> "5,5"
   function breve(v, lingua, max) {
     var t = String(Number(v.toFixed(max == null ? 2 : max)));
-    return (lingua === 'it' ? t.replace('.', ',') : t).replace('-', '\u2212');
+    return (lingua === 'en' ? t : t.replace('.', ',')).replace('-', '\u2212');
   }
 
   var api = { IPOTESI: IPOTESI, leggi: leggi, proposte: proposte, ebitdaRettificato: ebitdaRettificato, multipli: multipli,

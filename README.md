@@ -55,11 +55,13 @@ SwissCanton.html
 USState.html
 EuriborMac.html         solo un rimando a /EuriborX (app dismessa)
 strumenti/euribor_oggi.py   lo script che genera Euribor oggi in 5 lingue
+strumenti/fairvalue_test.js le prove dei calcoli di fAIrvalue sul web
 .github/workflows/euribor-oggi.yml   lo fa girare 4 volte al giorno
 tennis/                 simulatore ranking ATP
 finanza/                Euribor oggi in 5 lingue (euribor-oggi, -today, -aujourdhui,
-                        -heute, -hoy: GENERATE, non modificare a mano), Stock Tracker e
-                        Dashboard BCE (con chart.umd.min.js, Chart.js ospitato qui)
+                        -heute, -hoy: GENERATE, non modificare a mano), Stock Tracker,
+                        Dashboard BCE (con chart.umd.min.js, Chart.js ospitato qui) e
+                        fAIrvalue sul web (vedi «fAIrvalue sul web»)
 _redirects              rimandi di Cloudflare (per esempio /euribor-oggi -> /finanza/euribor-oggi)
 stampa/                 materiali stampa di Gottardo Live
 sitemap.xml  robots.txt  404.html  og.png
@@ -74,8 +76,8 @@ app-store-badge-*.svg   badge ufficiali Apple, uno per lingua (it, en, fr, de, e
 L'italiano sta nella radice; inglese, francese, tedesco e spagnolo stanno in
 `en/`, `fr/`, `de/`, `es/`, con gli **stessi nomi di file**: `EuriborX.html` →
 `/en/EuriborX`, `finanza/stock-tracker.html` → `/fr/finanza/stock-tracker`.
-Sono tradotte 16 pagine: home, le 11 pagine delle app, `privacy.html`,
-`404.html`, Stock Tracker e Dashboard BCE. Restano a parte Euribor oggi (generata
+Sono tradotte 17 pagine: home, le 11 pagine delle app, `privacy.html`,
+`404.html`, Stock Tracker, Dashboard BCE e fAIrvalue sul web. Restano a parte Euribor oggi (generata
 in 5 lingue dallo script), il simulatore ATP (`tennis/`, italiano e inglese), i
 materiali stampa e le pagine `app/` (già multilingua, scelgono la lingua del
 browser).
@@ -96,6 +98,22 @@ browser).
   aggiunte in tutte e 5 le lingue, con hreflang e selettore, oltre che in `sitemap.xml`.
 - Tedesco con la grafia svizzera (`ss`, mai `ß`), «du»; francese con «vous»;
   spagnolo con «tú». I nomi delle app non si traducono.
+
+### fAIrvalue sul web
+
+`finanza/fairvalue` e le 4 traduzioni: calcolo guidato del valore di una PMI, tutto
+nel browser e tutto gratuito. Le 5 pagine HTML sono solo la cornice; il resto è comune:
+
+- `finanza/fairvalue-calcoli.js`: i calcoli, funzioni pure. Dopo ogni modifica:
+  `node --test strumenti/fairvalue_test.js`.
+- `finanza/fairvalue.js`: schermate e testi. Ogni testo è una chiamata
+  `t(it, en, fr, de, es)`: se ne cambi uno, cambia tutte e 5 le lingue.
+- `finanza/fairvalue.css`: si aggiunge a `app/FairValue/fairvalue.css`.
+- Dopo una modifica a questi file, aggiorna `?v=` nelle 5 pagine.
+- La bozza sta in `localStorage` (`fairvalue-bozza`): se cambia, va aggiornata anche
+  `privacy.html` nelle 5 lingue.
+- La pagina dell'app (`/FairValue`) esiste solo in italiano e inglese: le versioni
+  francese, tedesca e spagnola dello strumento rimandano a quella inglese.
 
 ### La cartella `app/`: supporto e privacy
 

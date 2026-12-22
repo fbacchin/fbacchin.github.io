@@ -35,6 +35,20 @@ test('numeri: proposta di migliaia o milioni', () => {
   assert.deepEqual(C.proposte(C.leggi('0'), 1e4), []);
   assert.deepEqual(C.proposte(C.leggi('900.000'), 1e4), []);
 });
+test('numeri: francese, tedesco, spagnolo', () => {
+  for (const s of ['1,2 millions', '1,2 million', '1 200 000 €', '1\u202f200\u202f000', '1200 mille', '1,2 Millionen', '1,2 Mio.', '1.200 Tsd.', '1200 Tausend',
+    '1,2 millones', '1.200 mil', '1200 miles', 'TCHF 1200', '1200 kCHF', '1200 k€', '1,2 M€', '1,2 MCHF', '1\'200\'000 Franken', '1.200.000 francos', '1200000 euros'])
+    assert.equal(v(s), 1200000, s);
+  assert.equal(v('1 millón'), 1e6); assert.equal(v('1 Million'), 1e6); assert.equal(v('1 million'), 1e6);
+  assert.equal(v('850 mille'), 850000); assert.equal(v('850 mil'), 850000); assert.equal(v('850T'), 850000);
+  for (const s of ['5 fois', '5 mal', '5 veces', '5,0 x']) assert.equal(v(s, 'decimale'), 5, s);
+  assert.equal(C.importo(1200000, 'fr', 'EUR'), '1\u202f200\u202f000\u00a0€');
+  assert.equal(C.importo(-80000, 'de', 'EUR'), '\u221280.000\u00a0€');
+  assert.equal(C.importo(1200000, 'de', 'CHF'), 'CHF\u00a01’200’000');
+  assert.equal(C.breve(5.5, 'de'), '5,5'); assert.equal(C.breve(5.5, 'es'), '5,5');
+  // ciò che lo strumento scrive, lo strumento lo rilegge
+  for (const l of ['it', 'en', 'fr', 'de', 'es']) for (const c of ['EUR', 'CHF']) for (const n of [1200000, -80000, 950]) assert.equal(v(C.importo(n, l, c)), n, l + c + n);
+});
 test('scrittura dei numeri', () => {
   assert.equal(C.importo(1200000, 'it', 'EUR'), '1.200.000\u00a0€');
   assert.equal(C.importo(-80000, 'en', 'EUR'), '\u2212€80,000');
