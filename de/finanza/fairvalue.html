@@ -14,8 +14,8 @@
 <link rel="icon" type="image/png" href="/app/FairValue/favicon.png">
 <link rel="apple-touch-icon" href="/app/FairValue/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/app/FairValue/fairvalue.css?v=2026-11-27k">
-<link rel="stylesheet" href="/finanza/fairvalue.css?v=2026-12-22">
+<link rel="stylesheet" href="/app/FairValue/fairvalue.css?v=2026-12-23">
+<link rel="stylesheet" href="/finanza/fairvalue.css?v=2026-12-23">
 <link rel="canonical" href="https://bacchin.app/de/finanza/fairvalue">
 <link rel="alternate" hreflang="it" href="https://bacchin.app/finanza/fairvalue">
 <link rel="alternate" hreflang="en" href="https://bacchin.app/en/finanza/fairvalue">
@@ -28,9 +28,9 @@
 <div class="fv-foglio">
 
   <header class="fv-testata">
-    <a class="fv-marchio" href="/en/FairValue" hreflang="en"><img src="/app/FairValue/logo.png" width="187" height="36" alt="fAIrvalue"></a>
+    <a class="fv-marchio" href="/de/FairValue"><img src="/app/FairValue/logo.png" width="187" height="36" alt="fAIrvalue"></a>
+    <label class="fv-lingua"><select aria-label="Sprache" onchange="try{localStorage.setItem('bacchin-lang',this.value)}catch(e){}location.href=(this.value=='it'?'':'/'+this.value)+'/finanza/fairvalue'+location.hash"><option value="it">🇮🇹 Italiano</option><option value="en">🇬🇧 English</option><option value="fr">🇫🇷 Français</option><option value="de" selected>🇩🇪 Deutsch</option><option value="es">🇪🇸 Español</option></select></label>
   </header>
-  <nav class="lingue-sito" aria-label="Sprache"><a href="/finanza/fairvalue" hreflang="it" lang="it">Italiano</a> <a href="/en/finanza/fairvalue" hreflang="en" lang="en">English</a> <a href="/fr/finanza/fairvalue" hreflang="fr" lang="fr">Français</a> <strong lang="de">Deutsch</strong> <a href="/es/finanza/fairvalue" hreflang="es" lang="es">Español</a></nav>
 
   <div class="ft-corpo">
     <main id="app">
@@ -42,11 +42,11 @@
   </div>
 
   <div id="dati" hidden><span id="dati-testo"></span><button type="button" class="ft-link" data-az="cancella">Meine Daten löschen</button></div>
-  <footer class="fv-piede"><a href="/en/FairValue" hreflang="en">Die App fAIrvalue, bald für iPhone, iPad und Mac (auf Englisch)</a><br><a href="mailto:info@bacchin.app">info@bacchin.app</a>, <a href="/de/privacy">Datenschutz und Support</a><br>© 2026 Fabrizio Bacchin</footer>
+  <footer class="fv-piede"><a href="/de/FairValue">Die App fAIrvalue, bald für iPhone, iPad und Mac</a><br><a href="mailto:info@bacchin.app">info@bacchin.app</a>, <a href="/de/privacy">Datenschutz und Support</a><br>© 2026 Fabrizio Bacchin</footer>
   <div id="barra" hidden></div>
 </div>
 <div id="foglio" aria-hidden="true"></div>
 <script src="/finanza/fairvalue-calcoli.js?v=2026-12-22"></script>
-<script src="/finanza/fairvalue.js?v=2026-12-22"></script>
+<script src="/finanza/fairvalue.js?v=2026-12-23"></script>
 </body>
 </html>

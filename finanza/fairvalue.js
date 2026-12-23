@@ -8,7 +8,7 @@
     // Passi riservati all'app: esempio [2, 3, 4, 6, 7]. Vuoto = tutto aperto.
     // Vale per gli approfondimenti; le tre domande del primo intervallo restano aperte.
     passiBloccati: [],
-    linkApp: { it: '/FairValue', en: '/en/FairValue', fr: '/en/FairValue', de: '/en/FairValue', es: '/en/FairValue' }
+    linkApp: { it: '/FairValue', en: '/en/FairValue', fr: '/fr/FairValue', de: '/de/FairValue', es: '/es/FairValue' }
   };
 
   var C = window.FVCalcoli, I = C.IPOTESI;
@@ -899,10 +899,6 @@
       case 'stampa': window.print(); return;
     }
   });
-  document.querySelectorAll('.lingue-sito a[hreflang]').forEach(function (a) { a.addEventListener('click', function () {
-    try { localStorage.setItem('bacchin-lang', a.hreflang); } catch (e) {}
-    a.href = a.href.split('#')[0] + location.hash;
-  }); });
   var titolo = document.title;
   window.addEventListener('beforeprint', function () { if (foglio.innerHTML) document.title = 'fAIrvalue ' + (st.f.nome || '').replace(/[\\/:*?"<>|]/g, ' ') + ' ' + new Date().toISOString().slice(0, 10); });
   window.addEventListener('afterprint', function () { document.title = titolo; });

@@ -14,10 +14,13 @@
 <link rel="icon" type="image/png" href="/app/FairValue/favicon.png">
 <link rel="apple-touch-icon" href="/app/FairValue/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/app/FairValue/fairvalue.css?v=2026-11-27k">
+<link rel="stylesheet" href="/app/FairValue/fairvalue.css?v=2026-12-23">
 <link rel="canonical" href="https://bacchin.app/en/FairValue">
 <link rel="alternate" hreflang="it" href="https://bacchin.app/FairValue">
 <link rel="alternate" hreflang="en" href="https://bacchin.app/en/FairValue">
+<link rel="alternate" hreflang="fr" href="https://bacchin.app/fr/FairValue">
+<link rel="alternate" hreflang="de" href="https://bacchin.app/de/FairValue">
+<link rel="alternate" hreflang="es" href="https://bacchin.app/es/FairValue">
 <link rel="alternate" hreflang="x-default" href="https://bacchin.app/FairValue">
 </head>
 <body class="fv">
@@ -25,7 +28,7 @@
 
   <header class="fv-testata">
     <a class="fv-marchio" href="/en/FairValue"><img src="/app/FairValue/logo.png" width="187" height="36" alt="fAIrvalue"></a>
-    <label class="fv-lingua"><select aria-label="Language" onchange="try{localStorage.setItem('bacchin-lang',this.value)}catch(e){}location.href=this.value=='it'?'/FairValue':'/en/FairValue'"><option value="it">🇮🇹 Italiano</option><option value="en" selected>🇬🇧 English</option></select></label>
+    <label class="fv-lingua"><select aria-label="Language" onchange="try{localStorage.setItem('bacchin-lang',this.value)}catch(e){}location.href=(this.value=='it'?'':'/'+this.value)+'/FairValue'"><option value="it">🇮🇹 Italiano</option><option value="en" selected>🇬🇧 English</option><option value="fr">🇫🇷 Français</option><option value="de">🇩🇪 Deutsch</option><option value="es">🇪🇸 Español</option></select></label>
   </header>
 
   <main>
@@ -70,15 +73,15 @@
     <h2 id="t-schermate">What it looks like</h2>
     <div class="fv-schermate" role="region" aria-labelledby="t-schermate" tabindex="0">
       <figure>
-        <img src="/app/FairValue/img/en-1.png" width="300" height="652" alt="fAIrvalue on iPhone, step 1: the reported EBITDA of a sample company with adjustments for owner's pay, personal expenses and one-off items, and the adjusted EBITDA at the bottom.">
+        <img src="/app/FairValue/img/en-1.png?v=3" width="300" height="652" alt="fAIrvalue on iPhone, step 1: the reported EBITDA of a sample company with adjustments for owner's pay, personal expenses and one-off items, and the adjusted EBITDA at the bottom.">
         <figcaption>Step 1: EBITDA and adjustments</figcaption>
       </figure>
       <figure>
-        <img src="/app/FairValue/img/en-2.png" width="300" height="652" alt="fAIrvalue on iPhone, step 3: the discounted cash flow result with terminal value and enterprise value, and below it the sensitivity grid with the base case highlighted." loading="lazy">
+        <img src="/app/FairValue/img/en-2.png?v=3" width="300" height="652" alt="fAIrvalue on iPhone, step 3: the discounted cash flow result with terminal value and enterprise value, and below it the sensitivity grid with the base case highlighted." loading="lazy">
         <figcaption>Step 3: DCF and sensitivity</figcaption>
       </figure>
       <figure>
-        <img src="/app/FairValue/img/en-3.png" width="300" height="652" alt="fAIrvalue on iPhone, step 7: the preview of the one-page PDF summary, showing the equity value range of a sample company, from €4,803,591 to €7,126,056, and the button to share it." loading="lazy">
+        <img src="/app/FairValue/img/en-3.png?v=3" width="300" height="652" alt="fAIrvalue on iPhone, step 7: the preview of the one-page PDF summary, showing the equity value range of a sample company, from €4,803,591 to €7,126,056, and the button to share it." loading="lazy">
         <figcaption>Step 7: range and PDF summary</figcaption>
       </figure>
     </div>
@@ -144,7 +147,7 @@
     <h3>Details</h3>
     <dl>
       <div><dt>Platform</dt><dd>iPhone, iPad and Mac (iOS and macOS 26)</dd></div>
-      <div><dt>Languages</dt><dd>Italian and English</dd></div>
+      <div><dt>Languages</dt><dd>Italian, English, French, German and Spanish</dd></div>
       <div><dt>Support</dt><dd><a href="/app/FairValue/support">Support page</a></dd></div>
       <div><dt>Privacy</dt><dd><a href="/app/FairValue/privacy">Privacy policy</a></dd></div>
     </dl>

@@ -112,8 +112,8 @@ nel browser e tutto gratuito. Le 5 pagine HTML sono solo la cornice; il resto è
 - Dopo una modifica a questi file, aggiorna `?v=` nelle 5 pagine.
 - La bozza sta in `localStorage` (`fairvalue-bozza`): se cambia, va aggiornata anche
   `privacy.html` nelle 5 lingue.
-- La pagina dell'app (`/FairValue`) esiste solo in italiano e inglese: le versioni
-  francese, tedesca e spagnola dello strumento rimandano a quella inglese.
+- La pagina dell'app (`/FairValue`) esiste nelle stesse 5 lingue. Supporto e privacy
+  dell'app sono solo in italiano e inglese: le altre lingue rimandano all'inglese.
 
 ### La cartella `app/`: supporto e privacy
 

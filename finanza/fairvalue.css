@@ -14,12 +14,6 @@
 
 html:has(.fv-tool) { scroll-padding: 16px 0 84px; }
 
-/* Lingue: stesso selettore del resto del sito, con i colori di fAIrvalue */
-.fv-tool .lingue-sito { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 10px; font-size: 15px; }
-.fv-tool .lingue-sito a, .fv-tool .lingue-sito strong { padding: 6px 0; }
-.fv-tool .lingue-sito a { color: var(--fv-tenue); text-decoration: none; }
-.fv-tool .lingue-sito a:hover { color: var(--fv-ottone); text-decoration: underline; }
-.fv-tool .lingue-sito strong { font-weight: 600; }
 .fv-tool h1, .fv-tool h2, .fv-tool .ft-scelte button, .fv-tool th, .fv-tool label, .fv-tool .ft-primo { overflow-wrap: break-word; }
 .fv-tool:lang(de) h1, .fv-tool:lang(de) th { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 14 6 6; }
 

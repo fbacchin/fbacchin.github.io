@@ -14,10 +14,13 @@
 <link rel="icon" type="image/png" href="/app/FairValue/favicon.png">
 <link rel="apple-touch-icon" href="/app/FairValue/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/app/FairValue/fairvalue.css?v=2026-11-27k">
+<link rel="stylesheet" href="/app/FairValue/fairvalue.css?v=2026-12-23">
 <link rel="canonical" href="https://bacchin.app/FairValue">
 <link rel="alternate" hreflang="it" href="https://bacchin.app/FairValue">
 <link rel="alternate" hreflang="en" href="https://bacchin.app/en/FairValue">
+<link rel="alternate" hreflang="fr" href="https://bacchin.app/fr/FairValue">
+<link rel="alternate" hreflang="de" href="https://bacchin.app/de/FairValue">
+<link rel="alternate" hreflang="es" href="https://bacchin.app/es/FairValue">
 <link rel="alternate" hreflang="x-default" href="https://bacchin.app/FairValue">
 </head>
 <body class="fv">
@@ -25,7 +28,7 @@
 
   <header class="fv-testata">
     <a class="fv-marchio" href="/FairValue"><img src="/app/FairValue/logo.png" width="187" height="36" alt="fAIrvalue"></a>
-    <label class="fv-lingua"><select aria-label="Lingua" onchange="try{localStorage.setItem('bacchin-lang',this.value)}catch(e){}location.href=this.value=='it'?'/FairValue':'/en/FairValue'"><option value="it" selected>🇮🇹 Italiano</option><option value="en">🇬🇧 English</option></select></label>
+    <label class="fv-lingua"><select aria-label="Lingua" onchange="try{localStorage.setItem('bacchin-lang',this.value)}catch(e){}location.href=(this.value=='it'?'':'/'+this.value)+'/FairValue'"><option value="it" selected>🇮🇹 Italiano</option><option value="en">🇬🇧 English</option><option value="fr">🇫🇷 Français</option><option value="de">🇩🇪 Deutsch</option><option value="es">🇪🇸 Español</option></select></label>
   </header>
 
   <main>
@@ -70,15 +73,15 @@
     <h2 id="t-schermate">Come si presenta</h2>
     <div class="fv-schermate" role="region" aria-labelledby="t-schermate" tabindex="0">
       <figure>
-        <img src="/app/FairValue/img/it-1.png?v=2" width="300" height="652" alt="fAIrvalue su iPhone, passo 1: l'EBITDA di bilancio di un'azienda di esempio con le rettifiche per compenso del titolare, spese personali e voci straordinarie, e l'EBITDA rettificato in fondo.">
+        <img src="/app/FairValue/img/it-1.png?v=3" width="300" height="652" alt="fAIrvalue su iPhone, passo 1: l'EBITDA di bilancio di un'azienda di esempio con le rettifiche per compenso del titolare, spese personali e voci straordinarie, e l'EBITDA rettificato in fondo.">
         <figcaption>Passo 1: EBITDA e rettifiche</figcaption>
       </figure>
       <figure>
-        <img src="/app/FairValue/img/it-2.png?v=2" width="300" height="652" alt="fAIrvalue su iPhone, passo 3: il risultato dei flussi di cassa scontati con valore terminale e valore d'impresa, e sotto la griglia di sensibilità con il caso base evidenziato." loading="lazy">
+        <img src="/app/FairValue/img/it-2.png?v=3" width="300" height="652" alt="fAIrvalue su iPhone, passo 3: il risultato dei flussi di cassa scontati con valore terminale e valore d'impresa, e sotto la griglia di sensibilità con il caso base evidenziato." loading="lazy">
         <figcaption>Passo 3: DCF e sensibilità</figcaption>
       </figure>
       <figure>
-        <img src="/app/FairValue/img/it-3.png?v=2" width="300" height="652" alt="fAIrvalue su iPhone, passo 7: l'anteprima del riepilogo PDF di una pagina, con l'intervallo di valore del capitale di un'azienda di esempio e il pulsante per condividerlo." loading="lazy">
+        <img src="/app/FairValue/img/it-3.png?v=3" width="300" height="652" alt="fAIrvalue su iPhone, passo 7: l'anteprima del riepilogo PDF di una pagina, con l'intervallo di valore del capitale di un'azienda di esempio e il pulsante per condividerlo." loading="lazy">
         <figcaption>Passo 7: intervallo e riepilogo PDF</figcaption>
       </figure>
     </div>
@@ -144,7 +147,7 @@
     <h3>Scheda tecnica</h3>
     <dl>
       <div><dt>Piattaforma</dt><dd>iPhone, iPad e Mac (iOS e macOS 26)</dd></div>
-      <div><dt>Lingue</dt><dd>Italiano e inglese</dd></div>
+      <div><dt>Lingue</dt><dd>Italiano, inglese, francese, tedesco e spagnolo</dd></div>
       <div><dt>Supporto</dt><dd><a href="/app/FairValue/support">Pagina di supporto</a></dd></div>
       <div><dt>Privacy</dt><dd><a href="/app/FairValue/privacy">Informativa</a></dd></div>
     </dl>

@@ -66,6 +66,8 @@ html { -webkit-text-size-adjust: 100%; }
 .fv-copertina h1 { font-size: clamp(38px, 9vw, 60px); }
 .fv .fv-sottotitolo { margin-top: 14px; color: var(--fv-tenue); font-size: 18px; }
 .fv-copertina h1, .fv .fv-sottotitolo, .fv .fv-apertura { text-align: justify; -webkit-hyphens: manual; hyphens: manual; }
+/* Titoli su due righe: giustificati si allargano troppo */
+.fv-copertina h1:is(:lang(fr), :lang(de), :lang(es)) { text-align: left; }
 .fv .fv-apertura { -webkit-hyphens: auto; hyphens: auto; }
 
 .fv-figura { margin: 32px 0 0; }
