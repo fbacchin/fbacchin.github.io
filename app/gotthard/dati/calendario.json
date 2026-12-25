@@ -1,5 +1,5 @@
 {
- "pubblicato": "2026-12-24T10:02:50Z",
+ "pubblicato": "2026-12-25T20:05:26Z",
  "giorni": [
   {
    "data": "2026-11-01",
@@ -151,56 +151,6 @@
      "nome": "Weihnachtsferien 2026/27",
      "regione": "CH-BS",
      "fonte": "https://data-bs.ch/stata/ed/schulferien/SchulferienBS.ics"
-    }
-   ]
-  },
-  {
-   "data": "2026-12-24",
-   "direzione": "north",
-   "livello": "critico",
-   "motivi": [
-    {
-     "tipo": "alta_stagione",
-     "regioni": 13
-    }
-   ]
-  },
-  {
-   "data": "2026-12-24",
-   "direzione": "south",
-   "livello": "critico",
-   "motivi": [
-    {
-     "tipo": "inizio_ferie",
-     "nome": "Winterferien 2026/27",
-     "regione": "CH-BE",
-     "fonte": "https://www.bern.ch/themen/bildung/schule/schulferien"
-    },
-    {
-     "tipo": "alta_stagione",
-     "regioni": 13
-    }
-   ]
-  },
-  {
-   "data": "2026-12-25",
-   "direzione": "north",
-   "livello": "critico",
-   "motivi": [
-    {
-     "tipo": "alta_stagione",
-     "regioni": 13
-    }
-   ]
-  },
-  {
-   "data": "2026-12-25",
-   "direzione": "south",
-   "livello": "critico",
-   "motivi": [
-    {
-     "tipo": "alta_stagione",
-     "regioni": 13
     }
    ]
   },
